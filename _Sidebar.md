@@ -1,6 +1,5 @@
 ## Documentation
 
-- [Aim](Home.md)
-- [Aim](Home.md)
-- [Aim](Home.md)
-- [Aim](Home.md)
+- [[Home]][Home]
+   - [[General]][Home#Genral Information]
+   - [[Aim]][Aim#Project Aim]
