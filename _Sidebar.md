@@ -1,6 +1,13 @@
 ## Documentation
 
-- [[Home]]
-   - [[Important Questions | Abroad]]
+## Home
+   - [[Important Questions | Home]]
    - [[Madness | plan]]
-   - [[Abroad]]
+
+## Technical Issues
+   - [[Generating Colours | color]] 
+   - [[Morphing Geometry of Grid | grid_morphing]] 
+
+## Documentation Preperation
+   - [[Compile Dissertation Report | latexcompile]]
+ 
