@@ -2,7 +2,7 @@
 
 ## Home
    - [[Important Questions | Home]]
-   - [[Madness | plan]]
+   - [[Madness | calendar]]
 
 ## Technical Issues
    - [[Generating Colours | color]] 
