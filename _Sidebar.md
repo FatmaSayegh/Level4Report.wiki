@@ -1,4 +1,4 @@
 ## Documentation
 
-- [[Home]][[Home page | Home]]
- - [[Abroad]][[Abroad page | Abroad]]
+- [[Home]][[Home]]
+ - [[My page yuhoo]][[Abroad]]
