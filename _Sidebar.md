@@ -1,6 +1,6 @@
 ## Documentation
 
 - [[Home]]
-   - [[Important Questions | Abroad]]
-   - [[Abroad]]
-   - [[Abroad]]
+   - [[Important Questions | Readings/Abroad]]
+   - [[Readings/Abroad]]
+   - [[Readings/Abroad]]
