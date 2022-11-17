@@ -1,4 +1,4 @@
 ## Documentation
 
-- [[Home]][Home]
- - [[Abroad]][Abroad]
+- [[Home]][[Home page | Home]]
+ - [[Abroad]][[Abroad page | Abroad]]
