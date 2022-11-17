@@ -1,8 +1,9 @@
 ## Documentation
 
 ## Home
-   - [[Important Questions | Home]]
-   - [[Madness | calendar]]
+   - [[Terms and Definitions in Graph Theory | terms_and_definitions.md]]
+   - [[Graph Theory Problems | topicExplanation.md]]
+   - [[Weekly Notes | calendar]]
 
 ## Technical Issues
    - [[Generating Colours | color]] 
@@ -10,4 +11,3 @@
 
 ## Documentation Preperation
    - [[Compile Dissertation Report | latexcompile]]
- 
