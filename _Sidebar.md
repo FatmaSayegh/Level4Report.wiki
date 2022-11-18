@@ -1,11 +1,13 @@
 ## Documentation
 
-## Home
+## Graph Theory
    - [[Home | Home]]
    - [[Terms and Definitions in Graph Theory | terms_and_definitions]]
    - [[Graph Theory Problems | topicExplanation]]
-   - [[Weekly Notes | weeklyNotes]]
    - [[Literature | resources]]
+
+## Aims and Objectives
+   - [[Objective | objective]]
 
 ## Technical Issues
    - [[Generating Colours | color]] 
@@ -13,3 +15,7 @@
 
 ## Documentation Preperation
    - [[Compile Dissertation Report | latexcompile]]
+
+## Project Management
+   - [[Methodology | methodology]]
+   - [[Weekly Notes | weeklyNotes]]
