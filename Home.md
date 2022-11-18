@@ -4,7 +4,6 @@ For Basic terms and definitions look at:
 
 ## Genral Information
 
-
 ## Project Aim
 
 ## Auxillary Information
