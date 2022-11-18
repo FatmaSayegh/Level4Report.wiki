@@ -1,7 +1,6 @@
 # Methodology: Visualization of Classical Graph Theory Problems.
 
-## Research
-**** Theoretical Aspects****
+**Theoretical Aspects**
 
 Reading graph theory text books to get abreast with the basic terminology, definitions and  
 theorems. Graph theory has two aspects. Computational and Mathematical. Exploration of both these aspects
