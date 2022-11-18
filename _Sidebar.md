@@ -8,8 +8,14 @@
 
 ## Aims and Objectives
    - [[Objective | objective]]
+   - [[Scope of the Project | projectScope.md]]
+   - [[Methodology | methodology]]
 
-## Technical Issues
+## Functional Programming
+   - [[Functional Programming for Front End | functional.md]]
+   - [[How Elm Works | elmExplanation.md]]
+
+## Technical Documentation
    - [[Generating Colours | color]] 
    - [[Morphing Geometry of Grid | grid_morphing]] 
 
@@ -17,5 +23,5 @@
    - [[Compile Dissertation Report | latexcompile]]
 
 ## Project Management
-   - [[Methodology | methodology]]
    - [[Weekly Notes | weeklyNotes]]
+   - [[Retrospectives | retrospectives]]
