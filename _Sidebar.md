@@ -24,4 +24,4 @@
 
 ## Project Management
    - [[Weekly Notes | weeklyNotes]]
-   - [[Retrospectives | retrospectives]]
+   - [[Retrospectives | retrospective]]
