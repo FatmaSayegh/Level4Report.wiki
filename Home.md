@@ -1,52 +1,9 @@
 # Visualization of Classical Graph Theory Problems
-This is a text.This is a text.This is a text.This is a text.This is a text.This
-is a text.This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text.       
+For Basic terms and definitions look at:
+[Terms and definitions](Documentation/terms_and_definitions.md)
 ## Genral Information
 
-This is a text.This is a text.This is a text.This is a text.This is a text.This
-is a text.This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text.       
 
 ## Project Aim
-This is a text.This is a text.This is a text.This is a text.This is a text.This
-is a text.This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text.       
 
 ## Auxillary Information
-
-This is a text.This is a text.This is a text.This is a text.This is a text.This
-is a text.This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text. This is a text. This is a text. This is a text. This is a text. This
-is a text.       
