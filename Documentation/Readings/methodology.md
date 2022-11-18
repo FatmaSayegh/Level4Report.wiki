@@ -63,7 +63,7 @@ in the initial stages of research.
 - Wireframe: Make a skeleton of the app. A visually appealing front end appropriate for displaying the media along with the explainations.
 - Determining appropriate ways to navigate from one topic to the next.
 
-## Project Management
+**Project Management**
 - A pert chart must be made which shows the order of different tasks, and which tasks can be scheduled simultaneously.
 - A weekly journal must be made to record the progress and an agenda for the next week must be proposed.
 - Weekly meetings with the supervisor for progress update and guidance. Minutes of the meeting should be taken down. Agenda for the
