@@ -2,7 +2,7 @@
 Visualization of Classical Graph Theory Problems
 Explaining and understanding the problem is the most important part of solving it.
 
-## Topics given by the supervisor
+# Topics given by the supervisor
 - Graph Clouring
 - Max k-Cut.
 - Min k-partion.
@@ -10,7 +10,7 @@ Explaining and understanding the problem is the most important part of solving i
 - Graph Isomorphism.
 - Hamiltonian Cycle.
 
-## Gantt Chart: 24 weeks starting 13 oct 
+# Gantt Chart: 24 weeks starting 13 oct 
 
 ### Initial Research (Week 1 - 3)
 The initial research must be about identifying the topics and understanding and developing a fair amount of confidence in them.
