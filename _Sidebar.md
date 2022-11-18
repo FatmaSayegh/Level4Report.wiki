@@ -1,9 +1,9 @@
 ## Documentation
 
 ## Home
-   - [[Terms and Definitions in Graph Theory | terms_and_definitions.md]]
-   - [[Graph Theory Problems | topicExplanation.md]]
-   - [[Weekly Notes | weeklyNotes.md]]
+   - [[Terms and Definitions in Graph Theory | terms_and_definitions]]
+   - [[Graph Theory Problems | topicExplanation]]
+   - [[Weekly Notes | weeklyNotes]]
 
 ## Technical Issues
    - [[Generating Colours | color]] 
