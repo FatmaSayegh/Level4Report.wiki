@@ -1,15 +1,12 @@
 ## Documentation
 
-## Graph Theory
-   - [[Home | aimsAndObjectives]]
+## Introduction
+   - [[Aims And Objectives | aimsAndObjectives]]
+   - [[Scope of the Project | scopeOfTheProject]]
    - [[Terms and Definitions in Graph Theory | terms_and_definitions]]
-   - [[Graph Theory Problems | topicExplanation]]
-   - [[Literature | resources]]
-
-## Aims and Objectives
-   - [[Objective | objective]]
-   - [[Scope of the Project | projectScope]]
+   - [[Explanation of Graph Theory Problems | topicExplanation]]
    - [[Methodology | methodology]]
+   - [[Literature | resources]]
 
 ## Functional Programming
    - [[Functional Programming for Front End | functional]]
