@@ -1,7 +1,7 @@
 ## Documentation
 
 ## Graph Theory
-   - [[Home | Home]]
+   - [[Home | aimsAndObjectives]]
    - [[Terms and Definitions in Graph Theory | terms_and_definitions]]
    - [[Graph Theory Problems | topicExplanation]]
    - [[Literature | resources]]
