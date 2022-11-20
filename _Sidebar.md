@@ -8,12 +8,12 @@
 
 ## Aims and Objectives
    - [[Objective | objective]]
-   - [[Scope of the Project | projectScope.md]]
+   - [[Scope of the Project | projectScope]]
    - [[Methodology | methodology]]
 
 ## Functional Programming
-   - [[Functional Programming for Front End | functional.md]]
-   - [[How Elm Works | elmExplanation.md]]
+   - [[Functional Programming for Front End | functional]]
+   - [[How Elm Works | elmExplanation]]
 
 ## Technical Documentation
    - [[Generating Colours | color]] 
