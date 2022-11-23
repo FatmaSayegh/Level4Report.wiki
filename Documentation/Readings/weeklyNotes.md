@@ -69,17 +69,28 @@
 
 ## Week 7
 ### Morphing a graph using Grid. 
-Topology (vertices and edges) and name remain the same, display geometry changes. (That is position of the graph)
-Vertices are reconstructed with the new positions
-Edges are created between the new vertices according to the original edges
-All together a new graph is created but it's topology is the same as the original one.
-The new graph can be said to be visually morphed version of the original. But essentially the same graph connection wise and vertex name and
-vertex color wise.
-
-### Put the Edges back.
-We are in a way creating a new graph, but it has the vertices of the same name, color but differnt positions
-For the edges to be the same as before 
-updateEdge takes an (old edge) and a (new list of vertices)
-then produces a Edge with new vertices according to the old Edge
+- We want to transform the graphs visual geometry, without changing the topology
+   - Therefore a function morphGraph was created so that a particular graph can be modified
+     by using a grid. A grid is nothing but a list of 3d vectors.
+   - This will also help us in making animations in the future.
+   - Will morphing a graph a new graph is created, but with the edges between the same vertices
+     as the original graph.
 
 ### Coloring mechanism
+- Colour is created out of HSL cylinder depending on the number of vertices to colour.
+- Some variation in Lightness and saturation is also done make the colours different.
+
+
+
+## Week 8
+### Animation
+
+- The morphGraph function which changes the geometry of a graph is used in animation, by morphing
+  a graph to a grid somewhere incremently nearer to the final position.
+
+- A bool field is added to the Vertex type, to reflect if the particular vertex is selected by keyboard or mouse.
+- Functionality is added to the animation such that edges connected to the chosen vertex and the vertices, related to
+  those edges are marked out specially.
+- Such selection of edges and highlighting of the connected vertices in 2 isomorphic graph can be used to explain
+  the definition of isomorphism.
+- A user story is being developed for isomorphism, on how to give a tour of animations and user interaction to the user.
