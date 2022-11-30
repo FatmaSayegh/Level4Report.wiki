@@ -94,3 +94,16 @@
 - Such selection of edges and highlighting of the connected vertices in 2 isomorphic graph can be used to explain
   the definition of isomorphism.
 - A user story is being developed for isomorphism, on how to give a tour of animations and user interaction to the user.
+
+## Week 9
+### Max-Cut
+
+- Animation for max cut was developed.
+- The edges were introduced by the help of a list of tuples of vertex numbers.
+- The two sets of vertices which form the max cut were hardcoded.
+- In the animation the two aforementioned sets move apart vertically clearly distinguishing the edges which connect the two sets.
+- The animation was done by the same mechanism as isomorphism.
+- Additionally a max-cut line was introduced, which shows the division of the two sets of vertices.
+- The line, wherever it intersects with the edges, makes a blue dot. This will
+  make the counting of the edges from one set to another easier for the  user.
+- The points of intersection was calculated by finding the point of intersection of two lines.
