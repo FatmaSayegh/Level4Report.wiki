@@ -1,7 +1,7 @@
 # Functional Programming for the Fron End
 
 ## What is functional programming?
-Functional programming is a programming paradigm in which the the functions
+Functional programming is a programming paradigm in which the functions are
 pure and are treated as first class citizens. That is they can be provided as
 input to other functions. They can be given as output to other functions.  They
 have types. They can be composed in very innovative ways as they have a
