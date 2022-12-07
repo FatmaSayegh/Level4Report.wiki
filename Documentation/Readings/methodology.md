@@ -1,14 +1,18 @@
 # Methodology: Visualization of Classical Graph Theory Problems.
 
-## Research
+In this section the initial methodology undertaken to execute this project
+is elaborated. Although as the project execution unfolds, the plan may
+get modified with new knowledge and understanding.
+
+## Initial Research
 
 ### Theoretical Aspects
 
-Reading graph theory text books to get abreast with the basic terminology, definitions and  
-theorems. Graph theory has two aspects. Computational and Mathematical. Exploration of both these aspects
-should be necessary for completion of this dissertation. Identification of related text books and research papers. 
-Along with the basics, individual graph theory problelms which should be incorporated in the dissertation must be explored
-in the initial stages of research.
+Going through graph theory literature to get abreast with the basic
+terminology, definitions and  theorems. Identification of related text books
+and research papers. Apart from the basics, individual graph theory problelms
+which should be incorporated in the dissertation must be explored in the
+initial stages of research.
 
 ### Topic Expoloration.
 - Identifying suitable graph theory text books and research articles.
@@ -37,9 +41,9 @@ in the initial stages of research.
 ### Once the topic is identified: 
 
 - Collect references for the dissertation report.
-- Write a short essay with diagrams. (Only for one's own understanding, and the report)
+- Write a short essay with diagrams for one's own understanding, and the project report.
 
-- Determine the ways the topic can be exposited visually. Just Visualization ideas.
+- Determine the ways the topic can be exposited visually. i.e. Visualization and user interaction ideas.
 - Selection of methods of exposition of a topic is going to be one of the most critical step. 
   It will require the ability to find the best way to get to the heart of the concept of a problem. 
 
@@ -64,7 +68,7 @@ in the initial stages of research.
 - Determining appropriate ways to navigate from one topic to the next.
 
 ## Project Management
-- A pert chart must be made which shows the order of different tasks, and which tasks can be scheduled simultaneously.
+- A gantt chart must be made which shows the order of different tasks, and which tasks can be scheduled simultaneously.
 - A weekly journal must be made to record the progress and an agenda for the next week must be proposed.
 - Weekly meetings with the supervisor for progress update and guidance. Minutes of the meeting should be taken down. Agenda for the
   next week must be set.
