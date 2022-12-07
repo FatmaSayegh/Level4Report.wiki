@@ -9,8 +9,8 @@
    - [[Literature | Literature]]
 
 ## Methods of Elucidation
-   - [[Animation | animation ]]
-   - [[User Interaction | userInteraction ]]
+   - [[Animation | animationElucidation ]]
+   - [[User Interaction | userInteractionElucidation ]]
 
 ## Graph Theory Problems in the Application
    - [[Isomorphism | isomporphsimDetail ]]
@@ -23,7 +23,7 @@
    - [[How Elm Works | elmExplanation]]
 
 ## Domain Modelling
-   - [[Topic Page | topicPage ]]
+   - [[Topic Switching | topicPage ]]
    - [[Animation | animationModelling ]]
    - [[User Interaction | userInteractionModelling ]]
    - [[Generating Colours | color]] 
