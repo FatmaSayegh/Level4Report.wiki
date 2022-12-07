@@ -8,9 +8,25 @@
    - [[Methodology | methodology]]
    - [[Literature | resources]]
 
+## Methods of Elucidation
+   - [[Animation | animation ]]
+   - [[User Interaction | userInteraction ]]
+
+## Graph Theory Problems in the Application
+   - [[Isomorphism | isomporphsimDetail ]]
+   - [[Max Cut | maxCutDetail]]
+   - [[Graph Coloring | graphColoringDetail ]]
+   - [[Vertex Cover | vertexCoverDetail]]
+
 ## Functional Programming
    - [[Functional Programming for Front End | functional]]
    - [[How Elm Works | elmExplanation]]
+
+## Domain Modelling
+   - [[Topic Page | topicPage ]]
+   - [[Animation | animationModelling ]]
+   - [[User Interaction | userInteractionModelling ]]
+   - [[Generating Colours | color]] 
 
 ## Technical Documentation
    - [[Generating Colours | color]] 

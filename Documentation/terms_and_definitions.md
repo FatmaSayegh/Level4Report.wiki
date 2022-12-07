@@ -17,11 +17,11 @@ Some basic definitions:
 
 -   E(G) is the edge set of graph G.
 
--   Degree of a vertex: deg(v). Number of edges connected to a vertex.
+-   Degree of a vertex defined as deg(v) is the number of edges connected to a vertex.
 
--   isolated vertex v: deg(v) = 0
+-   isolated vertex v is a vertex such that deg(v) = 0.
 
--   End vertex w: deg(w) = 1
+-   End vertex w is a vertex such that deg(w) = 1.
 
 ::: {#some-basic-facts}
 Some basic facts
