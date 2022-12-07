@@ -7,26 +7,26 @@ Graph theory.
 Some basic definitions:
 -----------------------
 
-### Vertices
+#### Vertices
 A graph has vertices. Which can be understood as points.
 
-### Edge:
+#### Edge:
 An edge is an unordered pair of vertices.
 
-### V(G)
-V(G) is the set of all the vertices of graph **G**.
+#### V(G)
+**V(G)** is the set of all the vertices of graph **G**.
 
-### E(G)
-E(G) is the set of all the edges of graph **G**.
+#### E(G)
+**E(G)** is the set of all the edges of graph **G**.
 
-### Degree
-Degree of a vertex defined as **deg(v)** is the number of edges connected to a vertex.
+#### Degree
+**Degree** of a vertex defined as **deg(v)** is the number of edges connected to a vertex.
 
 ### Isolated vertex
-V is an isolated vertex such that deg(v) = 0.
+A vertex **v** is an isolated vertex such that **deg(v)** = 0.
 
 ### End vertex
-End vertex is a vertex w is a vertex such that deg(w) = 1.
+**End vertex** is a vertex **w** is a vertex such that **deg(w)** = 1.
 
 
 ### Handshaking Lemma
