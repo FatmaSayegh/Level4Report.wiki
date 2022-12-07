@@ -22,31 +22,31 @@ An edge is an unordered pair of vertices.
 #### Degree
 **Degree** of a vertex defined as **deg(v)** is the number of edges connected to a vertex.
 
-### Isolated vertex
+#### Isolated vertex
 A vertex **v** is an isolated vertex such that **deg(v)** = 0.
 
-### End vertex
+#### End vertex
 **End vertex** is a vertex **w** is a vertex such that **deg(w)** = 1.
 
 
-### Handshaking Lemma
+#### Handshaking Lemma
 
 In any graph the sum of all the the vertex-degrees is an even number - in
 fact, twice the number of edges, since each edge contributes exactly 2
 to the sum.
 
-### Adjacency
+#### Adjacency
 
 Two vertices are adjacent if they have an edge between them. Two edges
 are adjacent if they have a vertex in common.
 
-### Metrical Properties
+#### Metrical Properties
 
 **Metrical properties:** are the Length and shape of the edges. 
 Irrelevant in graph theory. So if an edge is smaller , larger etc doesnt matter what
 matters if the edges between two vertices are connected or not )
 
-### Simple graphs:
+#### Simple graphs:
 Graphs with no loops and multiple edges. Here a loop means an edge from a vertex to itself.
 
 #### General graph:
