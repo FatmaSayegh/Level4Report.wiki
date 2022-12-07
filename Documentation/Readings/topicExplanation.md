@@ -4,7 +4,7 @@ In this section the topics shortlisted for the project are listed, followed by t
 Some suggestions regarding the initial stratetgies of visualization and elucidation of the topics
 have also been mentioned. In the course of the implementation of the project some of the topics
 mentioned below could be omitted. Furthermore the notes on visualization and user interaction for each topic
-are merely ideas they will undergo change while the project is being implemented.
+are merely ideas and they will undergo change while the project is being implemented.
 
 ### Topics Chosen for the Project
 - Graph Isomorphism
