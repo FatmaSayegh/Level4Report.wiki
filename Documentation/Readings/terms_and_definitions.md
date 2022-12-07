@@ -9,19 +9,19 @@ Some basic definitions:
 -----------------------
 :::
 
--   Vertices: A graph has vertices. Which can be understood as points.
+-   **Vertices:** A graph has vertices. Which can be understood as points.
 
--   Edge: An edge is an unordered pair of vertices.
+-   **Edge:** An edge is an unordered pair of vertices.
 
--   V(G) is the vetex set of graph G.
+-   **V(G)** is the vetex set of graph **G**.
 
--   E(G) is the edge set of graph G.
+-   **E(G)** is the edge set of graph **G**.
 
--   Degree of a vertex defined as deg(v) is the number of edges connected to a vertex.
+-   **Degree** of a vertex defined as **deg(v)** is the number of edges connected to a vertex.
 
--   isolated vertex v is a vertex such that deg(v) = 0.
+-   **Isolated vertex** v is a vertex such that deg(v) = 0.
 
--   End vertex w is a vertex such that deg(w) = 1.
+-   **End vertex** w is a vertex such that deg(w) = 1.
 
 ::: {#some-basic-facts}
 Some basic facts
@@ -32,9 +32,9 @@ Some basic facts
 ### Handshaking Lemma
 :::
 
-In any graph the sum of all the the vertex-degree is an even number - in
+In any graph the sum of all the the vertex-degrees is an even number - in
 fact, twice the number of edges, since each edge contributes exactly 2
-to the sum. Total summation of is edes\*2
+to the sum.
 
 ::: {#adjacency}
 ### Adjacency
@@ -44,22 +44,18 @@ Two vertices are adjacent if they have an edge between them. Two edges
 are adjacent if they have a vertex in common.
 
 ::: {#what-graphs-are-not-about}
-### What graphs are not about
+### Metrical Properties
 :::
 
-metrical properties: length and shape of the edges. (Irrelevant in graph
-theory). (so if an edge is smaller , larger etc doesnt matter what
+**Metrical properties:** are the Length and shape of the edges. 
+Irrelevant in graph theory. So if an edge is smaller , larger etc doesnt matter what
 matters if the edges between two vertices are connected or not )
-
-::: {#some-more-definitions}
-### Some more definitions
-:::
 
 ::: {#simple-graphs}
 #### Simple graphs:
 :::
 
-graphs with no loops and multiple edges.
+Graphs with no loops and multiple edges. Here a loop means an edge from a vertex to itself.
 
 ::: {#general-graph}
 #### General graph:
