@@ -23,7 +23,7 @@
    - [[How Elm Works | elmExplanation]]
 
 ## Domain Modelling
-   - [[Topic Switching | topicPage ]]
+   - [[Topic Switching | topicSwitching ]]
    - [[Animation | animationModelling ]]
    - [[User Interaction | userInteractionModelling ]]
    - [[Generating Colours | color]] 
