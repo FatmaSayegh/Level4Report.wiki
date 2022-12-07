@@ -14,10 +14,10 @@ A graph has vertices. Which can be understood as points.
 An edge is an unordered pair of vertices.
 
 ### V(G)
-V(G) is the vetex set of graph **G**.
+V(G) is the set of all the vertices of graph **G**.
 
 ### E(G)
-E(G) is the edge set of graph **G**.
+E(G) is the set of all the edges of graph **G**.
 
 ### Degree
 Degree of a vertex defined as **deg(v)** is the number of edges connected to a vertex.
