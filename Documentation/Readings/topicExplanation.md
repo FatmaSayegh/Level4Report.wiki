@@ -119,8 +119,8 @@ edges between these groups is maximised.
 	  The program will show the number of edges which flow between the two sets.
 	
 #### Animation for k-cut:
-	- Making a 3-cut by two curved lines on a simple graph to show how maximum number of edges have been cut by the two lines.
-	- Making a 2-cut by a line on a weighted graph, where the cut is made keeping the weights of the edges into consideration.
+- Making a 3-cut by two curved lines on a simple graph to show how maximum number of edges have been cut by the two lines.
+- Making a 2-cut by a line on a weighted graph, where the cut is made keeping the weights of the edges into consideration.
 
 - Ideas on constructing a graph such that max cut (2-cut) is known before hand.
 	- Take two sets of vertices, A and B, initialy with zero edges in the graph. 
