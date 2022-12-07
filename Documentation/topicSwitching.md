@@ -1,7 +1,8 @@
 ## Topic Switching. 
 
-The Model of the program is defined like the code as shown belo.
-As it can be seen it is meant to handle four differnt topics.
+At the highest level the program has to show a different topics
+therefore the Model of the program also reflects that categorization.
+Each data constructor of the type `Model` is named after a topic to be presented.
 
 ```Elm
 type Model =
@@ -31,6 +32,7 @@ update msg model =
 ```
 
 The `ToggleTopic` message is triggered by the event of keyboard press 'n' as shown below.
+If the user keeps on pressing she will cycle from one topic to another.
 
 ```Elm
 keyToMsg : String -> Msg
