@@ -24,8 +24,8 @@
 
 ## Domain Modelling
    - [[Topic Switching | topicSwitching ]]
-   - [[Animation | animationModelling ]]
-   - [[User Interaction | userInteractionModelling ]]
+   - [[Animation | animationModeling ]]
+   - [[User Interaction | userInteractionModeling ]]
    - [[Generating Colours | color]] 
 
 ## Technical Documentation
