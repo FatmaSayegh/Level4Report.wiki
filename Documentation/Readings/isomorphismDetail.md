@@ -15,7 +15,7 @@ There are additional functionalities as well. If the user presses the button
 "Pause Animation", the animation pauses , when he presses the same button
 (which now says "Play Button"), the animation starts from the paused state. The
 same Play/Pause functionality can be operated by pressing 'p' on the keyboard
-which will toggle the animation between Play and Pause state.
+which toggles the animation between Play and Pause state.
 
 If the user presses the button "Animation Restart", the animation starts from
 the beginning. The keyboard shortcut for this functionality is 'r'. With the
