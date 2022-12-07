@@ -1,4 +1,4 @@
-# Functional Programming for the Fron End
+# Functional Programming for the Front End
 
 ## What is functional programming?
 Functional programming is a programming paradigm in which the functions are
