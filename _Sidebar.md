@@ -6,7 +6,7 @@
    - [[Terms and Definitions in Graph Theory | terms_and_definitions]]
    - [[Explanation of Graph Theory Problems | topicExplanation]]
    - [[Methodology | methodology]]
-   - [[Literature | resources]]
+   - [[Literature | Literature]]
 
 ## Methods of Elucidation
    - [[Animation | animation ]]
