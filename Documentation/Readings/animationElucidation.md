@@ -1,6 +1,6 @@
 ### Animation
 
-Animation that is movement of objects on a display window can be used to convey
+Animation, that is movement of objects on a display window, can be used to convey
 information or insights which are difficult to be communicated by a still image
 or a diagram.  
 
