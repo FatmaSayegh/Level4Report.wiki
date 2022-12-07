@@ -1,4 +1,4 @@
-## Topic Explanation
+# Topic Explanation
 
 In this section the topics shortlisted for the project are listed, followed by their explanation.
 Some suggestions regarding the initial stratetgies of visualization and elucidation of the topics
