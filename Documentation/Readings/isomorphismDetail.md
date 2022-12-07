@@ -1,6 +1,6 @@
-## Graph Isomorphism Implementation
+# Graph Isomorphism Implementation
 
-### Animation
+## Animation
 The page has a display and an explanation part. The display contains a graph
 initially. When the user presses the button "Play Animation" or presses 'p' on
 the keyboard, a new graph arises out of the original one changing it's shape
