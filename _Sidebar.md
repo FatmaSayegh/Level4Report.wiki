@@ -22,9 +22,9 @@
    - [[Functional Programming for Front End | functional]]
    - [[How Elm Works | elmExplanation]]
 
-## Domain Modelling
-   - [[Topic Switching | topicSwitching ]]
-   - [[Animation | animationModeling ]]
+## Domain Modeling
+   - [[Topic Modeling | topicSwitching ]]
+   - [[Animation Modeling | animationModeling ]]
 
 ## Technical Documentation
    - [[Generating Colours | color]] 
