@@ -1,5 +1,11 @@
 ## Topic Explanation
 
+In this section the topics shortlisted for the project are listed, followed by their explanation.
+Some suggestions regarding the initial stratetgies of visualization and elucidation of the topics
+have also been mentioned. In the course of the implementation of the project some of the topics
+mentioned below could be omitted. Furthermore the notes on visualization and user interaction for each topic
+are merely ideas they will undergo change while the project is being implemented.
+
 ### Topics Chosen for the Project
 - Graph Isomorphism
 - Hamiltonian Cycle
@@ -18,19 +24,19 @@ vertices of G2. Here the graphs may appear to be different in appearance and the
 One way to explain this would be to manipulate the position of vertices and edges to be appear same as it's isomorphic counterpart.
 We want to show what isomorphism is.
 
-Visualization:
+#### Visualization:
 - Display two graphs which are visibly (topologically) different but isomorphic.
 
-User Interaction:
-	- Given a initial graph which the user can manipulate by draging its vertices to make it look equivalent to it's isomorphic equivalent.
-	- Position of vertices and edges in one of the graphs can be moved in an animation to make it look visually the same as
-  	  its isomorphic counterpart. Graph drawing algorithms should be employed here.
+#### User Interaction:
+- Given a initial graph which the user can manipulate by draging its vertices to make it look equivalent to it's isomorphic equivalent.
+- Position of vertices and edges in one of the graphs can be moved in an animation to make it look visually the same as
+  its isomorphic counterpart. Graph drawing algorithms should be employed here.
 
 ### Hamiltonian graphs:
 Graphs containing walks (moving from one edge to another) that include every vertex exactly once, ending at
 initial vertex. (so we should start and end in same point without repeating vertices and cover all the vertices).
 
-Visualization:
+#### Visualization:
 - Explaination can be given by giving an example graph with a hamiltonian cyle highlighted on it.
 - We can also give negative examples of paths which are not hamiltonian.
 - There can also be an Exercise for the user in which she is given a graph and and asked to mark the edges which would make a hamiltonian cycle.
@@ -41,11 +47,11 @@ Visualization:
 It is an optimization problem, where the objective is to assign to vertices of a graph a colour such that no two adjacent vertices
 have the same color, while keeping the number of colours employed to a minimum.
 
-Visualization: 
+#### Visualization: 
 - A properly coloured graph, which satisfies all the constraints can be displayed.
 - Integer Linear Programing can be explained here as well.
 
-User Interaction:
+#### User Interaction:
 - User is allowed to color vertices.
 - The program will warn the user if adjacent nodes are colored the same.
 - Will be like solving sudoku.
@@ -54,7 +60,7 @@ User Interaction:
 An Independent Set of a graph is a set of vertices such that no two vertices in that set are adjacent to each other.
 A Maximum Independent set is an Inpendent set with the largest possible number of vertices.
 
-Visualization:
+#### Visualization:
 - Show a graph with members of an Independent Set coloured differently from the rest of the vertices.
 - Show the same graph with maximum independent set.
 
@@ -63,14 +69,15 @@ A clique is a set of vertices of a graph such that all the vertices are
 connected to each other. This set is defined in such a way that there is no
 other vertex in the graph which can be added to the set, while preserving the
 property that all the vertices are connected to every other.
-Visualization: 
+
+#### Visualization: 
 - In a graph, a clique can be highlighted by colouring the vertices and the edges involed in the clique.
 
 ### Finding Minimum spanning tree in Graph
 In a connected graph, minimum spanning tree is a subset of edges such that, all the vertices are connected. This should be a tree
 without any cycles and the summation of weights should be minimum if there are more than one spanning trees present in the graph.
 
-Visualization:
+#### Visualization:
 - In a succession the following can be done
 	- Show what a connected graph is. (Define what a connected graph is.)
 	- Draw spanning tree on the graph. (Define what a spanning tree is.)
@@ -80,12 +87,12 @@ Visualization:
 Minimum Vertex cover of a graph is the minimum amount of vertices such that, all the edges in the graph 
 must have one of such vertices as at least one of their endpoints.
 
-Visualization:
+#### Visualization:
 Animation:
 - Show how only a few vertices can cover all the edges, and such vertices are the vertex cover of the graph.
 - Show all the constraints of the definition are satisfied.
 
-Interactive:
+#### Interactive:
 - The user chooses an vertex and all the edges incident on it light up.
 - Keeps choosing a vertex until all the edges light up.
 
@@ -96,7 +103,7 @@ groups is maximum. In a weighted graph, where the edges are weighted, the weight
 A maximum k-cut, is generalised version of maximum cut, where the graph is partitioned into k subsets, such that the number of
 edges between these groups is maximised.
 
-Visualization:
+#### Visualization:
 
 - 2-cut Animation:
 	- Making a 2-cut by a curved line on a simple graph to show how maximum number of edges have been cut between the two groups of vertices.
@@ -111,7 +118,7 @@ Visualization:
 	- Let the user choose the vertices he wants to be in set A. The rest of vertices will auto-matically will be assigned to set B. 
 	  The program will show the number of edges which flow between the two sets.
 	
-Animation for k-cut:
+#### Animation for k-cut:
 	- Making a 3-cut by two curved lines on a simple graph to show how maximum number of edges have been cut by the two lines.
 	- Making a 2-cut by a line on a weighted graph, where the cut is made keeping the weights of the edges into consideration.
 
