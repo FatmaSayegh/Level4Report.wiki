@@ -13,7 +13,7 @@
    - [[User Interaction | userInteractionElucidation ]]
 
 ## Graph Theory Problems in the Application
-   - [[Isomorphism | isomporphsimDetail ]]
+   - [[Isomorphism Page | isomorphismDetail ]]
    - [[Max Cut | maxCutDetail]]
    - [[Graph Coloring | graphColoringDetail ]]
    - [[Vertex Cover | vertexCoverDetail]]
