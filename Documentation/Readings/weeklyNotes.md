@@ -107,3 +107,37 @@
 - The line, wherever it intersects with the edges, makes a blue dot. This will
   make the counting of the edges from one set to another easier for the  user.
 - The points of intersection was calculated by finding the point of intersection of two lines.
+
+## Week 10-11
+### Graph Coloring
+- Graph Coloring developed as a user interaction exercise.
+- The user has to pick a color from a color palette and color vertices.
+- The color chosen is shown in the differently sized color block on the palette.
+- After choosing the color, the user has to click the vertex and then the vertex will acquire the chosen color.
+- If two color of two adjacent vertices are same then the user is notified of the error in a message on the explanation panel.
+
+### Vertex Cover
+- Vertex Cover is developed as a user interaction exercise.
+- The user clicks on the vertices, or presses a number on the keyboard the select a vertex.
+- The selected vertex appears differently on the screen (in golden color).
+- The minimum vertex cover of a graph is 4 in length. If the user uses more than 4 vertices, the explantion
+part advices him to use only 4 vertices.
+
+
+## Week 11-12
+
+### Navigation Buttons
+- Play/Pause buttons were added to play pause the animations for a particular topic.
+- Navigation pane at the bottom has buttons, and names of the next and previous topics.
+
+### Tree Width
+- Tree width animation prepared.
+- Method to find centroid of the subgraphs, included.
+- Elucidation based on pressing forward button to make the animation go forward.
+- With each stage in animation the explanation text changes to suit the same.
+
+### Max 3 Cut
+- Max cut hitherto only had a max 2 cut demonstration.
+- Max 3 cut was added to it.
+- Animation of Max 3 cut was prepared. 
+- A way to navigate between one animation to the next for the same topic was divised.
