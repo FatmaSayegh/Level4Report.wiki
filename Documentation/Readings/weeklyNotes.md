@@ -141,3 +141,25 @@ part advices him to use only 4 vertices.
 - Max 3 cut was added to it.
 - Animation of Max 3 cut was prepared. 
 - A way to navigate between one animation to the next for the same topic was divised.
+
+## Semester 2: Week 1
+- Working on Dissertation Report
+- Improving animations (smoothing out)
+- Started Home Page
+- Device Compatibility
+- Started About Page
+- Learning testing techniques
+
+## Semester 2: Week 2
+- Quiz added in Isomorphism, graph coloring and vertex cover.
+- Working on Dissertation Report
+- About Page
+- Device Compatibility
+- Working on Dissertation Report
+- Evaluation Plan 
+
+## Semester 2: Week 3
+- Evaluation survey form distribution
+- Testing
+- Working on Dissertation Report
+
