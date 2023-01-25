@@ -10,5 +10,4 @@ Any graph can be decomposed into a tree. Trivially, a graph can be tree decompos
 all of it’s vertices in just one node. But it will not be a very useful tree decomposition. Therefore
 a good tree decomposition of a tree is the one which has small pieces. Tree width is defined as
 the size of the biggest piece 𝑉𝑡 − 1. A tree-width of a graph is the minimum of such possible
-tree widths across all possible tree-decompositions. See Kleinberg and Tardos (2006) in the
-bibliography.
+tree widths across all possible tree-decompositions.
