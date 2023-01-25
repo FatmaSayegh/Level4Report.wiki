@@ -17,6 +17,7 @@
    - [[Max Cut | maxCutDetail]]
    - [[Graph Coloring | graphColoringDetail ]]
    - [[Vertex Cover | vertexCoverDetail]]
+   - [[Vertex Cover | treeWidthDetail]]
 
 ## Functional Programming
    - [[Functional Programming for Front End | functional]]
