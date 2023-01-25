@@ -12,8 +12,8 @@ a good tree decomposition of a tree is the one which has small pieces. Tree widt
 the size of the biggest piece 𝑉𝑡 − 1. A tree-width of a graph is the minimum of such possible
 tree widths across all possible tree-decompositions.
 
-## Desing of Implementaion
-Animation: The topic Tree Width is explained in a multi-part animation. The first part begins
+## Design
+The topic Tree Width is explained in a multi-part animation. The first part begins
 with a graph in which the vertices are arranged in a circular pattern. The circular form conceals
 a tree like structure which can be abstracted out of the graph.
 The user while reading the explanation is instructed to press the ’forward‘ button to move to the
