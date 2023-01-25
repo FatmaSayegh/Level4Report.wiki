@@ -6,5 +6,5 @@ in a single GitHub repository.
 The web application concerning the project is deployed on the WWW using Netlify.
 
 ## Retrospectives
-A lookback at the months of October and November:
+An example restrospective for the month of October.
 ![RetrospectiveImage](https://github.com/FatmaSayegh/Level4Report/blob/master/Retros/RetroNov.png)
