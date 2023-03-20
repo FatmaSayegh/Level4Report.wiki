@@ -4,7 +4,7 @@
 ## Week 2
 - Read the basics of graph terminologies and definitions.
 - Made a tentative list of topics.
-- Wrote the defintion of Graph Isomorphism and Hamiltonian paths. 
+- Wrote the defintion of Graph Isomorphism and Hamiltonian paths.
 
 ## Week 3 (Planned)
 ### Agenda given by the professor
@@ -39,10 +39,10 @@
 - Make notes.
 
 #### Tentative Topics Chosen:
-- Graph Isomorphism								(Studied)  
+- Graph Isomorphism								(Studied)
 - Hamiltonian Cycle								(Studied)
 - Graph Colouring								(Studied)
-- Indentification of Independent Set			(Studied)       
+- Indentification of Independent Set			(Studied)
 - Identification of Cliques in a Graph
 - Finding Minimum spanning tree in Graph
 - Finding of Vertex cover
@@ -68,7 +68,7 @@
 - Modified the survey for better.
 
 ## Week 7
-### Morphing a graph using Grid. 
+### Morphing a graph using Grid.
 - We want to transform the graphs visual geometry, without changing the topology
    - Therefore a function morphGraph was created so that a particular graph can be modified
      by using a grid. A grid is nothing but a list of 3d vectors.
@@ -139,7 +139,7 @@ part advices him to use only 4 vertices.
 ### Max 3 Cut
 - Max cut hitherto only had a max 2 cut demonstration.
 - Max 3 cut was added to it.
-- Animation of Max 3 cut was prepared. 
+- Animation of Max 3 cut was prepared.
 - A way to navigate between one animation to the next for the same topic was divised.
 
 ## Semester 2: Week 1
@@ -156,10 +156,44 @@ part advices him to use only 4 vertices.
 - About Page
 - Device Compatibility
 - Working on Dissertation Report
-- Evaluation Plan 
+- Evaluation Plan
 
 ## Semester 2: Week 3
 - Evaluation survey form distribution
 - Testing
 - Working on Dissertation Report
 
+
+## Semester 2: Week 4
+- Analysis of Evaluation
+- Shortlisting of implementable feedback.
+- Working on Dissertation Report (Feedback).
+
+## Semester 2: Week 5
+- Implement changes in the application based on the feedback.
+- Working on Dissertation Report (Feedback)
+
+## Semester 2: Week 6
+- Did not work due to health issue.
+
+## Semester 2: Week 7
+- Writing dissertation (Proofreading: Introduction, Background).
+- Writing dissertation (Future work, reflections)
+
+## Semester 2: Week 8
+- Writing dissertation (Proofreading: Introduction, Background, Design).
+- Writing dissertation (Making corrections: Introduction, Background, Design).
+- Writing dissertation (Writing: Conclusion)
+- Started to work on presentation.
+
+## Semester 2: Week 9
+- Writing dissertation (Proofreading: Implementation, Evaluation).
+- Writing dissertation (Minor changes in referencing  and definitions).
+- Working on presentation
+
+## Semester 2: Week 10
+- Working on other coursework.
+
+## Semester 2: Week 11
+- Working on dissertation (Final proof reading)
+- Working on presentation.
